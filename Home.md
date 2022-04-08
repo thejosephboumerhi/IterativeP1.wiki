@@ -9,7 +9,7 @@ For the enemy to "kill" the player: [https://youtu.be/TR-Zf2z2Nkc](https://youtu
 
 For the teleports: [https://youtu.be/WzzxjFD6-Mg](https://youtu.be/WzzxjFD6-Mg)
 
-For the bouncepads: [https://youtu.be/ZnL8DAJxL5o](https://youtu.be/ZnL8DAJxL5o)
+For the bouncepads: [https://youtu.be/ZnL8DAJxL5o](https://youtu.be/ZnL8DAJxL5o), (Made it but decided not to use it)
 
 For the cooldown being applied to the slow-mo: [https://youtu.be/NX8cX3osMFc](https://youtu.be/NX8cX3osMFc)
 
