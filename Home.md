@@ -16,4 +16,4 @@ For the cooldown being applied to the slow-mo: [https://youtu.be/NX8cX3osMFc](ht
 *Some others had been placed in a few scripts
 
 # Reflection:
-Soon...
+Due to motivations and just being lost as how to follow documentation or just looking. I fortunately had Owen give a feedback. And what Cassandra said. Her being somewhat giddy when she got to the 
