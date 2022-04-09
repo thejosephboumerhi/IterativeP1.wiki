@@ -1,5 +1,5 @@
 # Hypothesis:
-. Even with the errors it has currently, I find that from what was. While things are still rough, I have taken into consideration the feedback from the initial version of P1. Even with the bugs and errors, I find that soon after resolving them, I'll have a solid final game out of this.
+Basically I am running with doing the iterative on P1 as I've thought it, the other choice was P2, P3 felt like . Even with the errors it has currently, I find that from what was. While things are still rough, I have taken into consideration the feedback from the initial version of P1. Even with the bugs and errors, I find that soon after resolving them, I'll have a solid final game out of this.
 
 Reference for the scripts:
 
